@@ -1,4 +1,3 @@
-
 import React from "react";
 import {
   FaLinkedin,
@@ -30,7 +29,7 @@ function App() {
           style={{ margin: "20px 0", textAlign: "center" }}
         >
           <a
-            href="/curriculum_joseHenriqueJardim.pdf"
+            href="/Curriculo_Jose_Henrique.pdf"
             download="Curriculo_Jose_Henrique.pdf"
             className="btn-download"
             style={{
@@ -94,9 +93,14 @@ function App() {
           <li>
             <FaCertificate />
             {" "}
+            <strong>Curso Introdutório para Agente de Combate às Endemias (ACE)</strong>
+            {" - "}Universidade Federal do Rio Grande do Norte (UFRN) / AVASUS (2026, 40h)
+          </li>
+
+          <li>
             <strong>Fundamentos do Hardware do Computador</strong>
             {" - "}Nave do Conhecimento / Cisco Networking Academy
-            (concluído em 30/10/2026)
+            (2026, 18h)
           </li>
 
           <li>
@@ -111,6 +115,16 @@ function App() {
           </li>
 
           <li>
+            <strong>Curso NodeJS Completo</strong>
+            {" - "}Danki Code (2026, 8h)
+          </li>
+
+          <li>
+            <strong>Curso ReactJS Completo</strong>
+            {" - "}Danki Code (2026, 4h)
+          </li>
+
+          <li>
             <strong>Curso Introdução ao n8n</strong>
             {" - "}Danki Code (2026, 1h)
           </li>
@@ -122,7 +136,7 @@ function App() {
 
           <li>
             <strong>Curso de Extensão em Neurociência e Vendas</strong>
-            {" - "}PUCRS (2026)
+            {" - "}PUCRS (2026, 10h)
           </li>
         </ul>
       </section>
@@ -148,7 +162,7 @@ function App() {
 
           <li>
             <strong>Suporte e Operações:</strong>
-            {" "}Análise de logs, documentação técnica e suporte básico a usuários.
+            {" "}Análise de logs, documentação técnica, hardware e suporte básico a usuários.
           </li>
 
           <li>
@@ -178,7 +192,7 @@ function App() {
             </li>
 
             <li>
-              Apoio direto à equipa técnica no manuseio e operação
+              Apoio direto à equipe técnica no manuseio e operação
               da centrífuga e do cooler para preservação de materiais.
             </li>
 
