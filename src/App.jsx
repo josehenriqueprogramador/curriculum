@@ -93,6 +93,21 @@ function App() {
           <li>
             <FaCertificate />
             {" "}
+            <strong>Análise espacial dos dados do Sinasc e do SIM</strong>
+            {" - "}Universidade Federal do Rio Grande do Norte (UFRN) / AVASUS (2026, 40h)
+          </li>
+
+          <li>
+            <strong>Curso Introdutório para Agente Comunitário de Saúde (ACS)</strong>
+            {" - "}Universidade Federal do Rio Grande do Norte (UFRN) / AVASUS (2026, 40h)
+          </li>
+
+          <li>
+            <strong>Gestão de Custos no Sistema Único de Saúde (SUS): bases teórico-metodológicas para aplicação nos serviços de saúde</strong>
+            {" - "}Universidade Federal do Rio Grande do Norte (UFRN) / AVASUS (2026, 30h)
+          </li>
+
+          <li>
             <strong>Curso Introdutório para Agente de Combate às Endemias (ACE)</strong>
             {" - "}Universidade Federal do Rio Grande do Norte (UFRN) / AVASUS (2026, 40h)
           </li>
